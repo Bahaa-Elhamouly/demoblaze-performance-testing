@@ -1,0 +1,28 @@
+# Ignore JMeter backup and temp files
+*.bak
+*.tmp
+*.log
+*.lock
+*.lck
+
+# Ignore JMeter bin or lib folders (if copied locally by mistake)
+bin/
+lib/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore JMeter generated report cache (keep only final exported HTML)
+reports/*/content/
+reports/*/stats.json
+
+# Keep only our project folders
+!.jmx
+!.jtl
+!test-plans/
+!results/
+!reports/
+!screenshots/
+!README.md
